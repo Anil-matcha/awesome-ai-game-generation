@@ -57,6 +57,7 @@ Tools where you describe a game in natural language and get a playable, shippabl
 
 Purpose-built generators for game-ready art, textures, and 3D models (not full games).
 
+- [FrameSprite](https://www.framesprite.com/) — AI 2D game sprite animation and transparent sprite sheet generator for Unity, Godot, and Cocos, with free browser sprite sheet and tilemap tools.
 - [Meshy](https://www.meshy.ai/) — Covers the most steps of the 3D pipeline in one platform: text/image-to-3D, auto-rigging, and 500+ animation presets.
 - [Tripo3D](https://www.tripo3d.ai/) — Fast text/image-to-3D generation (~8s average) with topology auto-optimized for game engines and built-in character rigging.
 - [Luma AI / Genie](https://lumalabs.ai/) — Strong at photorealistic environment generation; Luma Genie is a fast, generous free tier for 3D prototyping.
