@@ -52,6 +52,7 @@ Tools where you describe a game in natural language and get a playable, shippabl
 - [Ludo.ai](https://ludo.ai/) — Ideation/research tool for game designers combining text/image generation with AI-powered market and trend search.
 - [the9bit](https://the9bit.com/) — AI game creation platform focused on rapid iterative prototyping.
 - [Promethean AI](https://www.prometheanai.com/) — AI co-creator for populating and building 3D game environments through natural-language commands.
+- [Mable](https://mable.gg/) — Describe a game in Mable Studio (web or phone app), publish it to mable.gg and the Mable app where people play it in the browser, and see who plays. Its MCP server (`gg.mable/mable`) lets Claude Code, Codex or Cursor publish HTML games and read play stats.
 
 ## AI 2D/3D Asset Generators
 
@@ -130,6 +131,7 @@ Organizations actively building AI game generation products or foundational mode
 | Summer Engine | Shippable game | Godot 4 | Most generous (Steam-ready) | Full, shippable indie games |
 | the9bit | Playable prototype | Proprietary | Limited | Rapid iteration |
 | Ludo.ai | Design docs, concepts, market research | N/A (ideation, not runtime) | Free tier for ideas | Pre-production ideation |
+| Mable | Playable browser game published to a mable.gg link and the Mable app | HTML5 (browser) | Yes | Making a game on web or phone and getting it played |
 
 *Table reflects public info as of mid-2026 — capabilities and pricing change quickly in this space; PRs to correct/update welcome.*
 
