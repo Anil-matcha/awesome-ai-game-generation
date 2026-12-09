@@ -59,6 +59,7 @@ Purpose-built generators for game-ready art, textures, and 3D models (not full g
 
 - [Meshy](https://www.meshy.ai/) — Covers the most steps of the 3D pipeline in one platform: text/image-to-3D, auto-rigging, and 500+ animation presets.
 - [Tripo3D](https://www.tripo3d.ai/) — Fast text/image-to-3D generation (~8s average) with topology auto-optimized for game engines and built-in character rigging.
+- [Mint Modeler](https://mint.gg/free-ai-3d-model-generator) — Text-to-3D and image-to-3D GLB model generator paired with 8,500+ free CC0 downloadable 3D game assets ([Mint Free 3D Models](https://mint.gg/free-3d-models)) and a hosted remote [3D MCP server](https://mint.gg/3d-mcp-server) for Claude Code, Cursor, and Codex.
 - [Luma AI / Genie](https://lumalabs.ai/) — Strong at photorealistic environment generation; Luma Genie is a fast, generous free tier for 3D prototyping.
 - [Scenario](https://www.scenario.com/) — Game-engine-aware asset generation built specifically for 2D game art and textures.
 - [Layer](https://layer.ai/) — AI creative pipeline for 2D game art and consistent style asset generation.
