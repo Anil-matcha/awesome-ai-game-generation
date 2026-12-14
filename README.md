@@ -52,6 +52,7 @@ Tools where you describe a game in natural language and get a playable, shippabl
 - [Ludo.ai](https://ludo.ai/) — Ideation/research tool for game designers combining text/image generation with AI-powered market and trend search.
 - [the9bit](https://the9bit.com/) — AI game creation platform focused on rapid iterative prototyping.
 - [Promethean AI](https://www.prometheanai.com/) — AI co-creator for populating and building 3D game environments through natural-language commands.
+- [Arcade.fun](https://arcade.fun/) — Browser game platform with a Creator Studio and an MCP server ([source](https://github.com/FlicLabs/arcade-fun-mcp)) that lets coding agents fetch HTML5/3D game templates and handbooks, import openly licensed assets, run QA checks and publish playable browser games.
 
 ## AI 2D/3D Asset Generators
 
