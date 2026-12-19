@@ -82,6 +82,7 @@ Engines that give in-game characters LLM-driven conversation, memory, and behavi
 - Unity Muse — Unity's first-party generative AI toolset for texture, animation, and behavior authoring inside the editor.
 - Godot + AI agent workflows — a fast-growing category; see GitHub topic [`ai-game-development`](https://github.com/topics/ai-game-development) for active open-source projects.
 - Unreal Engine AI assistants — emerging first- and third-party copilots for Blueprint/C++ scripting and asset placement.
+- [iuiu](https://11i.xyz/) — Browser game hosting and multiplayer backend for AI coding agents (MCP server, `@iuiu-game/cli`, and agent skill) to publish playable HTML5, Three.js, and WebGL games with edge rooms, leaderboards, cloud saves, and voice chat.
 
 ## Level & Content Generation (PCG)
 
