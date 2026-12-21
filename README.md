@@ -59,6 +59,7 @@ Purpose-built generators for game-ready art, textures, and 3D models (not full g
 
 - [Meshy](https://www.meshy.ai/) — Covers the most steps of the 3D pipeline in one platform: text/image-to-3D, auto-rigging, and 500+ animation presets.
 - [Tripo3D](https://www.tripo3d.ai/) — Fast text/image-to-3D generation (~8s average) with topology auto-optimized for game engines and built-in character rigging.
+- [Tripo MCP](https://github.com/AceDataCloud/TripoMCP) - MCP integration for taking an image to a prototype 3D asset, then retrieving and exporting it as glTF, OBJ or FBX through the metered Tripo API.
 - [Luma AI / Genie](https://lumalabs.ai/) — Strong at photorealistic environment generation; Luma Genie is a fast, generous free tier for 3D prototyping.
 - [Scenario](https://www.scenario.com/) — Game-engine-aware asset generation built specifically for 2D game art and textures.
 - [Layer](https://layer.ai/) — AI creative pipeline for 2D game art and consistent style asset generation.
