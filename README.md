@@ -48,6 +48,7 @@ Systems that generate an interactive, playable world in real time from actions/p
 Tools where you describe a game in natural language and get a playable, shippable result.
 
 - [Rosebud AI](https://rosebud.ai/) — The most mature prompt-to-game platform; generates playable 2D/3D games (Phaser-based) with an in-browser chat editor, exportable code, and free hosting. Best for fast arcade/prototype loops.
+- [Seele AI](https://www.seeles.ai/) — Build a 2D or 3D game from a prompt, refine the controls and level layout in chat, and publish it on the web.
 - [Summer Engine](https://www.summerengine.com/) — In-engine AI agent for Godot 4 that builds the game with you; most generous free tier for a game you can actually ship to Steam.
 - [Ludo.ai](https://ludo.ai/) — Ideation/research tool for game designers combining text/image generation with AI-powered market and trend search.
 - [the9bit](https://the9bit.com/) — AI game creation platform focused on rapid iterative prototyping.
