@@ -95,6 +95,8 @@ Classic and AI-driven procedural content generation — level layouts, quests, l
 - Gameplay video corpora used to train world models (e.g. the 30,000+ hour internal dataset behind Genie 3) — mostly proprietary; watch for public releases as the field matures.
 - Benchmark suites for evaluating interactive world models on action-consistency, memory/persistence, and visual fidelity are still nascent — no standardized public leaderboard yet as of 2026.
 
+- [Duomika 2027 AI-Generated HTML5 Games Benchmark](https://duomika.com/benchmarks/ai-html5-game-report-2027) — Live open empirical dataset ([JSON](https://duomika.com/api/benchmarks/ai-games-2027?format=json) / [CSV](https://duomika.com/api/benchmarks/ai-games-2027?format=csv)) and blind community Elo leaderboard comparing Claude, Gemini, and Codex across 748+ playable AI-generated HTML5/WebGL browser games.
+
 ## Papers & Research
 
 - Genie 3: A new frontier for world models — Google DeepMind (2025)
@@ -121,6 +123,8 @@ Organizations actively building AI game generation products or foundational mode
 - GitHub topic [`ai-game-development`](https://github.com/topics/ai-game-development) — actively populated, good source for finding new open-source projects as they appear.
 - GitHub topic [`game-generator`](https://github.com/topics/game-generator) — projects specifically generating playable games via AI/LLMs.
 - GitHub topic [`world-models`](https://github.com/topics/world-models) — research and open implementations of interactive world models.
+
+- [Duomika](https://duomika.com/jam) — Ad-free community arcade and recurring AI Game Jam (423+ playable AI-built browser game entries) with 20 MB `.zip` sandbox hosting, CLI, and open MCP/A2A endpoints.
 
 ## Comparison: Full-Game Generators
 
