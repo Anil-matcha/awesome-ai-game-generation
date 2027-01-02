@@ -47,6 +47,7 @@ Systems that generate an interactive, playable world in real time from actions/p
 
 Tools where you describe a game in natural language and get a playable, shippable result.
 
+- [AZIA by Lille](https://github.com/Townsvilledh/azia-by-lille) — Free open-source (AGPL-3.0) gaming segment of the Lille autonomous agent: direct the game you want and Lille carries it through study, design, 3D, rig, animation and engine stages with licence, proof-run and screenshot-grade gates; site at https://azia-by-lille.pages.dev. `open-source`
 - [Rosebud AI](https://rosebud.ai/) — The most mature prompt-to-game platform; generates playable 2D/3D games (Phaser-based) with an in-browser chat editor, exportable code, and free hosting. Best for fast arcade/prototype loops.
 - [Summer Engine](https://www.summerengine.com/) — In-engine AI agent for Godot 4 that builds the game with you; most generous free tier for a game you can actually ship to Steam.
 - [Ludo.ai](https://ludo.ai/) — Ideation/research tool for game designers combining text/image generation with AI-powered market and trend search.
